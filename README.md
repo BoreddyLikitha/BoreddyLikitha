@@ -1,135 +1,216 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:21262d&height=220&section=header&text=Boreddy%20Likitha&fontSize=48&fontColor=e6edf3&fontAlignY=38&desc=AI/ML%20Engineer%20•%20Data%20Scientist%20•%20Full%20Stack%20Developer&descSize=18&descAlignY=60&descColor=58a6ff&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=260&text=Boreddy%20Likitha&fontSize=55&color=0:0d1117,100:58a6ff&stroke=58a6ff&fontColor=ffffff" width="100%"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=800&lines=Building+AI-Powered+Applications;RAG+Pipelines+%7C+LLM+Systems+%7C+Agents;Data+Science+%7C+Power+BI+%7C+Analytics;Next.js+%7C+FastAPI+%7C+Docker;Learning+by+building+real+projects" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2500&pause=800&color=58A6FF&center=true&vCenter=true&width=850&lines=AI%2FML+Engineer;Building+RAG+Pipelines+%26+LLM+Systems;Data+Science+%7C+Full+Stack+Development;FastAPI+%7C+Next.js+%7C+Docker;Learning+by+Building+Real+Projects" />
 
 <br/><br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=linkedin&logoColor=58a6ff)](https://linkedin.com/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-161b22?style=for-the-badge&logo=vercel&logoColor=58a6ff)](https://yourportfolio.com)
-[![Email](https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=58a6ff)](mailto:yourmail@gmail.com)
-[![Resume](https://img.shields.io/badge/Resume-161b22?style=for-the-badge&logo=googledrive&logoColor=58a6ff)](https://drive.google.com/)
+<a href="https://linkedin.com">
+  <img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=58a6ff"/>
+</a>
 
-![Visitors](https://komarev.com/ghpvc/?username=yourusername&label=Visitors&color=58a6ff&style=for-the-badge&labelColor=161b22)
+<a href="https://github.com">
+  <img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=ffffff"/>
+</a>
+
+<a href="mailto:yourmail@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-0d1117?style=for-the-badge&logo=gmail&logoColor=EA4335"/>
+</a>
+
+<a href="https://yourportfolio.com">
+  <img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=58a6ff"/>
+</a>
+
+<img src="https://komarev.com/ghpvc/?username=yourusername&label=PROFILE+VIEWS&color=58a6ff&style=for-the-badge"/>
 
 </div>
 
 ---
 
-# 👨‍💻 About Me
+# ⚡ About Me
 
-- 🎓 CS undergraduate passionate about intelligent systems
-- 🤖 Building AI-powered applications, RAG pipelines, and LLM workflows
-- 📊 Interested in Data Science, analytics dashboards, and semantic search
-- 🌐 Full Stack Developer with modern backend + frontend systems
-- 🚀 Learning by building one real-world project at a time
+```yaml
+name: Boreddy Likitha
+role: AI/ML Engineer
 
----
+focus:
+  - RAG Pipelines
+  - Multi-Agent Systems
+  - Semantic Search
+  - AI-Powered Applications
+  - Full Stack Development
 
-# 🧠 Core Skills
+currently_learning:
+  - LLM Fine-Tuning
+  - AI Orchestration
+  - Scalable Backend Systems
+  - Production AI Pipelines
 
-### 🤖 AI / LLM Systems
-- RAG pipelines
-- LLM fine-tuning
-- Multi-agent systems
-- Semantic search
-
-### 📊 Data Science & BI
-- EDA
-- Power BI dashboards
-- DAX measures
-- Business intelligence
-
-### ✈️ AI Agent Development
-- Autonomous agents
-- Tool-calling pipelines
-- LLM orchestration
-- Intelligent workflows
-
-### 🌐 Full Stack
-- Next.js
-- Node.js
-- Docker
-- Microservices architecture
+motto:
+  "Learning by building real-world projects"
+```
 
 ---
 
 # 🚀 Featured Projects
 
-## 🧠 AI Mock Interview Trainer — Placement Assistant
+<table>
+<tr>
+<td width="50%">
 
-> Production-grade AI-native platform that simulates technical interviews with voice interaction, DSA challenges, ATS resume intelligence, and RAG-powered personalised feedback.
+## 🧠 AI Mock Interview Trainer
 
-![LLM](https://img.shields.io/badge/LLM-161b22?style=flat-square&logoColor=58a6ff)
-![RAG](https://img.shields.io/badge/RAG-161b22?style=flat-square&logoColor=58a6ff)
-![Next.js](https://img.shields.io/badge/Next.js-161b22?style=flat-square&logo=nextdotjs&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-161b22?style=flat-square&logo=docker&logoColor=2496ED)
+Production-grade AI-native platform for:
+
+- Voice-based interviews
+- ATS resume intelligence
+- Dynamic DSA challenges
+- RAG-powered feedback
+- AI interview orchestration
+
+### ⚙️ Tech Stack
+
+![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=58a6ff)
 ![FastAPI](https://img.shields.io/badge/FastAPI-161b22?style=flat-square&logo=fastapi&logoColor=00C7B7)
+![Docker](https://img.shields.io/badge/Docker-161b22?style=flat-square&logo=docker&logoColor=2496ED)
+![MongoDB](https://img.shields.io/badge/MongoDB-161b22?style=flat-square&logo=mongodb&logoColor=47A248)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161b22?style=flat-square&logo=postgresql&logoColor=336791)
 
----
+</td>
+
+<td width="50%">
 
 ## ✈️ AI Travel Agent
 
-> Autonomous LLM-powered travel planning assistant using tool-calling and orchestration to generate intelligent trip plans.
+LLM-powered autonomous travel planning assistant.
+
+### Features
+
+- Tool Calling
+- Smart itinerary generation
+- AI orchestration
+- Live planning workflow
+- Personalized recommendations
+
+### ⚙️ Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=58a6ff)
-![Agents](https://img.shields.io/badge/LLM_Agents-161b22?style=flat-square&logoColor=58a6ff)
-![Tool Calling](https://img.shields.io/badge/Tool_Calling-161b22?style=flat-square&logoColor=58a6ff)
+![LLM](https://img.shields.io/badge/LLM-161b22?style=flat-square&logoColor=58a6ff)
+![Agents](https://img.shields.io/badge/Agents-161b22?style=flat-square&logoColor=58a6ff)
+![LangChain](https://img.shields.io/badge/LangChain-161b22?style=flat-square&logoColor=58a6ff)
 
----
+</td>
+</tr>
+</table>
 
-## 🍕 Pizza Sales Analytics — Power BI Dashboard
+<br/>
 
-> Business intelligence dashboard analysing revenue trends, order sizes, product performance, and sales insights using Power BI and DAX.
+<table>
+<tr>
+<td width="50%">
+
+## 🍕 Pizza Sales Analytics
+
+Business intelligence dashboard analyzing:
+
+- Revenue trends
+- Product performance
+- Order patterns
+- Customer insights
+- Interactive dashboards
+
+### ⚙️ Stack
 
 ![Power BI](https://img.shields.io/badge/Power_BI-161b22?style=flat-square&logo=powerbi&logoColor=F2C811)
 ![DAX](https://img.shields.io/badge/DAX-161b22?style=flat-square&logoColor=58a6ff)
 ![Analytics](https://img.shields.io/badge/Analytics-161b22?style=flat-square&logoColor=58a6ff)
 
+</td>
+
+<td width="50%">
+
+## 🤖 AI Agent Development
+
+Building intelligent autonomous systems.
+
+### Features
+
+- Multi-agent workflows
+- Tool-use pipelines
+- Autonomous execution
+- Intent parsing
+- LLM coordination
+
+### ⚙️ Stack
+
+![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=58a6ff)
+![LLM](https://img.shields.io/badge/LLM-161b22?style=flat-square&logoColor=58a6ff)
+![Agents](https://img.shields.io/badge/AI_Agents-161b22?style=flat-square&logoColor=58a6ff)
+
+</td>
+</tr>
+</table>
+
 ---
 
-# 🧰 Tech Stack
+# 🧰 Tech Arsenal
 
 <div align="center">
 
-### Languages
+## 💻 Languages
 
-![Python](https://img.shields.io/badge/Python-161b22?style=for-the-badge&logo=python&logoColor=58a6ff)
-![Java](https://img.shields.io/badge/Java-161b22?style=for-the-badge&logo=openjdk&logoColor=58a6ff)
-![JavaScript](https://img.shields.io/badge/JavaScript-161b22?style=for-the-badge&logo=javascript&logoColor=FFD700)
-![HTML5](https://img.shields.io/badge/HTML5-161b22?style=for-the-badge&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-161b22?style=for-the-badge&logo=css3&logoColor=1572B6)
+<img src="https://skillicons.dev/icons?i=python,java,javascript,html,css,mysql&theme=dark" />
 
-### AI · ML · Data Science
+<br/><br/>
 
-![PyTorch](https://img.shields.io/badge/PyTorch-161b22?style=for-the-badge&logo=pytorch&logoColor=EE4C2C)
-![LangChain](https://img.shields.io/badge/LangChain-161b22?style=for-the-badge&logoColor=58a6ff)
-![Scikit Learn](https://img.shields.io/badge/Scikit_Learn-161b22?style=for-the-badge&logo=scikitlearn&logoColor=F7931E)
-![OpenCV](https://img.shields.io/badge/OpenCV-161b22?style=for-the-badge&logo=opencv&logoColor=5C3EE8)
+## 🤖 AI / ML / Data Science
 
-### Backend · DevOps
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv&theme=dark" />
 
-![FastAPI](https://img.shields.io/badge/FastAPI-161b22?style=for-the-badge&logo=fastapi&logoColor=00C7B7)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-161b22?style=for-the-badge&logo=springboot&logoColor=6DB33F)
-![Docker](https://img.shields.io/badge/Docker-161b22?style=for-the-badge&logo=docker&logoColor=2496ED)
-![MongoDB](https://img.shields.io/badge/MongoDB-161b22?style=for-the-badge&logo=mongodb&logoColor=47A248)
+<br/><br/>
+
+## 🌐 Backend / Frontend / DevOps
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,fastapi,docker,mongodb,git,linux,vscode&theme=dark" />
 
 </div>
 
 ---
 
-# 📊 GitHub Stats
+# 📊 GitHub Analytics
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" height="170"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yourusername&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9"/>
 
 <br/><br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=yourusername&theme=tokyonight&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff" width="60%"/>
+<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=yourusername&theme=tokyonight&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff"/>
+
+<br/><br/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=yourusername&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff&area=true"/>
+
+</div>
+
+---
+
+# 🏆 Achievements
+
+<div align="center">
+
+| Achievement | Details |
+|---|---|
+| 🥇 Hackathon Finalist | Meta PyTorch OpenEnv × Scaler |
+| 💰 Prize Pool | $30K |
+| 🤖 AI Project | Multi-Agent RL System |
+| 🚀 Tech Used | GRPO + Qwen2.5 |
+| 📍 Event | Bangalore 2025 |
 
 </div>
 
@@ -137,16 +218,47 @@
 
 # 🔭 Currently Working On
 
-- 🤖 AI agents and orchestration systems
-- 📚 RAG pipelines and vector databases
-- 📊 Data analytics dashboards
-- 🌐 Full stack AI applications
-- 🚀 Open to internships and collaborations
+<div align="center">
+
+| AI/ML | Backend | Data Science |
+|---|---|---|
+| RAG Systems | FastAPI APIs | Power BI |
+| LLM Fine-Tuning | Spring Boot | Analytics |
+| Multi-Agent AI | Docker | Dashboards |
+| Semantic Search | Microservices | Visualization |
+
+</div>
+
+---
+
+# 🐍 Contribution Snake
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+
+</div>
+
+---
+
+# 💬 Dev Quote
+
+<div align="center">
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight"/>
+
+</div>
 
 ---
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:21262d,50:161b22,100:0d1117&height=120&section=footer&text=Open%20to%20AI%20%2F%20ML%20Opportunities&fontColor=58a6ff&fontSize=16&animation=fadeIn" width="100%"/>
+## ⚡ Open To
+
+AI/ML • Data Science • Full Stack • Internships • Collaborations
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,100:0d1117&height=120&section=footer&text=Thanks%20for%20visiting!&fontColor=ffffff&fontSize=22"/>
 
 </div>
