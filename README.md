@@ -1,515 +1,152 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8"/>
-<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Boreddy Likitha — AI/ML Engineer</title>
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet"/>
-<style>
-  :root {
-    --bg: #0d1117;
-    --surface: #161b22;
-    --surface2: #21262d;
-    --border: #30363d;
-    --text: #e6edf3;
-    --muted: #8b949e;
-    --accent: #58a6ff;
-    --green: #3fb950;
-    --gold: #e3b341;
-    --orange: #f0883e;
-  }
+<div align="center">
 
-  * { margin: 0; padding: 0; box-sizing: border-box; }
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:21262d&height=220&section=header&text=Boreddy%20Likitha&fontSize=48&fontColor=e6edf3&fontAlignY=38&desc=AI/ML%20Engineer%20•%20Data%20Scientist%20•%20Full%20Stack%20Developer&descSize=18&descAlignY=60&descColor=58a6ff&animation=fadeIn" width="100%"/>
 
-  body {
-    background: var(--bg);
-    color: var(--text);
-    font-family: 'Syne', sans-serif;
-    line-height: 1.6;
-  }
+<br/>
 
-  /* ── TOP FILE BADGE ── */
-  .top-badge {
-    padding: 28px 40px 0;
-  }
-  .file-pill {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    background: var(--surface);
-    border: 0.5px solid var(--border);
-    border-radius: 20px;
-    padding: 5px 16px;
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 12px;
-    color: var(--green);
-  }
-  .file-pill::before {
-    content: '';
-    width: 8px; height: 8px;
-    border-radius: 50%;
-    background: var(--green);
-    box-shadow: 0 0 6px var(--green);
-    flex-shrink: 0;
-  }
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=800&lines=Building+AI-Powered+Applications;RAG+Pipelines+%7C+LLM+Systems+%7C+Agents;Data+Science+%7C+Power+BI+%7C+Analytics;Next.js+%7C+FastAPI+%7C+Docker;Learning+by+building+real+projects" alt="Typing SVG" />
 
-  /* ── HERO ── */
-  .hero {
-    padding: 22px 40px 0;
-  }
-  .hero h1 {
-    font-size: 56px;
-    font-weight: 800;
-    letter-spacing: -2px;
-    line-height: 1.05;
-    margin-bottom: 10px;
-  }
-  .hero h1 .last { color: var(--accent); }
+<br/><br/>
 
-  .hero-roles {
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 13px;
-    color: var(--muted);
-    margin-bottom: 18px;
-  }
-  .hero-roles span { color: var(--accent); }
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=linkedin&logoColor=58a6ff)](https://linkedin.com/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-161b22?style=for-the-badge&logo=vercel&logoColor=58a6ff)](https://yourportfolio.com)
+[![Email](https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=58a6ff)](mailto:yourmail@gmail.com)
+[![Resume](https://img.shields.io/badge/Resume-161b22?style=for-the-badge&logo=googledrive&logoColor=58a6ff)](https://drive.google.com/)
 
-  .hero-bio {
-    font-size: 15px;
-    color: #c9d1d9;
-    max-width: 580px;
-    line-height: 1.75;
-    margin-bottom: 28px;
-  }
-
-  /* ── BUTTONS ── */
-  .btn-row {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-    margin-bottom: 20px;
-  }
-  .btn {
-    display: inline-flex;
-    align-items: center;
-    gap: 7px;
-    padding: 9px 20px;
-    border-radius: 8px;
-    font-family: 'Syne', sans-serif;
-    font-size: 13px;
-    font-weight: 700;
-    text-decoration: none;
-    border: 1px solid var(--border);
-    background: var(--surface);
-    color: var(--text);
-    cursor: pointer;
-    transition: border-color 0.15s, background 0.15s, transform 0.12s;
-  }
-  .btn:hover { border-color: var(--accent); background: var(--surface2); transform: translateY(-1px); }
-  .btn.primary { background: #1f6feb; border-color: #1f6feb; color: #fff; }
-  .btn.primary:hover { background: #388bfd; border-color: #388bfd; }
-
-  /* ── TAGS ── */
-  .tag-row {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 9px;
-    margin-bottom: 40px;
-    padding: 0 40px;
-  }
-  .tag {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 11px;
-    padding: 5px 14px;
-    border-radius: 20px;
-    border: 1px solid;
-    font-weight: 600;
-  }
-  .tag.ai   { color: var(--accent); border-color: #1f3a5e; background: #0d1f35; }
-  .tag.full { color: var(--green);  border-color: #1a3d20; background: #0d2010; }
-  .tag.open { color: var(--gold);   border-color: #3d2e00; background: #1f1800; }
-
-  /* ── DIVIDER ── */
-  .divider {
-    border: none;
-    border-top: 0.5px solid var(--border);
-    margin: 0 40px 32px;
-  }
-
-  /* ── SECTION LABEL ── */
-  .section-label {
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 11px;
-    color: var(--accent);
-    letter-spacing: 2.5px;
-    text-transform: uppercase;
-    margin: 0 40px 20px;
-    display: flex;
-    align-items: center;
-    gap: 12px;
-  }
-  .section-label::after {
-    content: '';
-    flex: 1;
-    height: 0.5px;
-    background: var(--border);
-  }
-
-  /* ── SKILLS GRID ── */
-  .skills-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 12px;
-    margin: 0 40px 40px;
-  }
-  .skill-card {
-    background: var(--surface);
-    border: 0.5px solid var(--border);
-    border-radius: 12px;
-    padding: 18px 20px;
-    display: flex;
-    align-items: flex-start;
-    gap: 14px;
-    transition: border-color 0.2s, transform 0.15s;
-  }
-  .skill-card:hover { border-color: var(--accent); transform: translateY(-2px); }
-  .skill-icon {
-    font-size: 22px;
-    width: 42px;
-    height: 42px;
-    border-radius: 10px;
-    background: var(--surface2);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-shrink: 0;
-  }
-  .skill-info .sk-title {
-    font-size: 14px;
-    font-weight: 700;
-    color: var(--text);
-    margin-bottom: 4px;
-  }
-  .skill-info .sk-desc {
-    font-size: 12px;
-    color: var(--muted);
-    line-height: 1.5;
-  }
-
-  /* ── PROJECTS ── */
-  .projects {
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
-    margin: 0 40px 40px;
-  }
-  .project-card {
-    background: var(--surface);
-    border: 0.5px solid var(--border);
-    border-radius: 14px;
-    padding: 22px 24px;
-    position: relative;
-    transition: border-color 0.2s, transform 0.15s;
-  }
-  .project-card:hover { border-color: #444; transform: translateX(3px); }
-  .project-card.featured {
-    border-color: #1f4080;
-    background: linear-gradient(135deg, #161b22 0%, #0d1f35 100%);
-  }
-  .project-card.featured:hover { border-color: var(--accent); }
-
-  .featured-badge {
-    position: absolute;
-    top: 18px; right: 20px;
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 10px;
-    letter-spacing: 1px;
-    text-transform: uppercase;
-    background: #0d1f35;
-    color: var(--accent);
-    border: 0.5px solid #1f4080;
-    border-radius: 5px;
-    padding: 3px 10px;
-  }
-
-  .proj-icon { font-size: 22px; margin-bottom: 10px; }
-  .proj-title {
-    font-size: 17px;
-    font-weight: 700;
-    color: var(--text);
-    margin-bottom: 10px;
-    padding-right: 80px;
-  }
-  .proj-desc {
-    font-size: 13px;
-    color: var(--muted);
-    line-height: 1.65;
-    margin-bottom: 16px;
-  }
-  .chips {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 7px;
-  }
-  .chip {
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 11px;
-    padding: 4px 11px;
-    border-radius: 6px;
-    background: var(--bg);
-    border: 0.5px solid var(--border);
-    color: var(--muted);
-    transition: border-color 0.15s, color 0.15s;
-    cursor: default;
-  }
-  .chip:hover { border-color: var(--accent); color: var(--accent); }
-
-  /* ── TECH STACK ── */
-  .stack-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
-    gap: 14px;
-    margin: 0 40px 40px;
-  }
-  .stack-col {
-    background: var(--surface);
-    border: 0.5px solid var(--border);
-    border-radius: 12px;
-    padding: 18px 20px;
-  }
-  .stack-col-label {
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 10px;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-    color: var(--accent);
-    margin-bottom: 14px;
-    padding-bottom: 10px;
-    border-bottom: 0.5px solid var(--border);
-  }
-  .stack-item {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    font-size: 13px;
-    color: var(--muted);
-    padding: 5px 0;
-    border-bottom: 0.5px solid #1a1f27;
-    transition: color 0.15s;
-  }
-  .stack-item:last-child { border-bottom: none; }
-  .stack-item:hover { color: var(--text); }
-  .stack-item::before { content: '●'; color: var(--accent); font-size: 6px; flex-shrink: 0; }
-
-  /* ── FOOTER ── */
-  .footer {
-    background: var(--surface);
-    border-top: 0.5px solid var(--border);
-    padding: 22px 40px;
-    text-align: center;
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 12px;
-    color: var(--muted);
-    letter-spacing: 1px;
-  }
-  .footer .hl { color: var(--gold); }
-
-  /* ── ANIMATIONS ── */
-  @keyframes fadeUp {
-    from { opacity: 0; transform: translateY(20px); }
-    to   { opacity: 1; transform: translateY(0); }
-  }
-  .hero         { animation: fadeUp 0.5s ease both; }
-  .btn-row      { animation: fadeUp 0.5s 0.1s ease both; opacity: 0; animation-fill-mode: forwards; }
-  .tag-row      { animation: fadeUp 0.5s 0.2s ease both; opacity: 0; animation-fill-mode: forwards; }
-  .skills-grid  { animation: fadeUp 0.5s 0.3s ease both; opacity: 0; animation-fill-mode: forwards; }
-  .projects     { animation: fadeUp 0.5s 0.4s ease both; opacity: 0; animation-fill-mode: forwards; }
-  .stack-grid   { animation: fadeUp 0.5s 0.5s ease both; opacity: 0; animation-fill-mode: forwards; }
-
-  @media (max-width: 640px) {
-    .hero h1 { font-size: 36px; }
-    .hero, .top-badge, .divider, .section-label, .tag-row { padding-left: 20px; padding-right: 20px; margin-left: 0; margin-right: 0; }
-    .skills-grid, .stack-grid { grid-template-columns: 1fr; margin: 0 20px 32px; }
-    .projects { margin: 0 20px 32px; }
-    .btn-row { padding: 0 20px; }
-    .stack-grid { grid-template-columns: 1fr; }
-  }
-</style>
-</head>
-<body>
-
-<!-- TOP FILE BADGE -->
-<div class="top-badge">
-  <span class="file-pill">open_to_opportunities.py</span>
-</div>
-
-<!-- HERO -->
-<div class="hero" style="padding:22px 40px 28px;">
-  <h1>Boreddy <span class="last">Likitha</span></h1>
-  <div class="hero-roles">AI/ML Engineer · <span>Data Scientist</span> · Full Stack Developer</div>
-  <p class="hero-bio">
-    CS undergrad passionate about intelligent systems — building AI-powered
-    applications, data analytics dashboards, and production-grade LLM pipelines.
-    Learning by building, one real problem at a time.
-  </p>
-  <div class="btn-row">
-    <a href="#" class="btn primary">🔗 LinkedIn</a>
-    <a href="#" class="btn">□ Portfolio</a>
-    <a href="#" class="btn">✉ Email</a>
-    <a href="#" class="btn">⌨ Resume</a>
-  </div>
-</div>
-
-<!-- TAGS -->
-<div class="tag-row">
-  <span class="tag ai">🤖 AI · LLM · Data Science</span>
-  <span class="tag full">Full Stack Builder</span>
-  <span class="tag open">Open to Internships</span>
-</div>
-
-<!-- 01 ABOUT -->
-<hr class="divider"/>
-<div class="section-label">01 — About</div>
-<div class="skills-grid">
-  <div class="skill-card">
-    <div class="skill-icon">🧠</div>
-    <div class="skill-info">
-      <div class="sk-title">AI / LLM Systems</div>
-      <div class="sk-desc">RAG pipelines, LLM fine-tuning, multi-agent systems, semantic search</div>
-    </div>
-  </div>
-  <div class="skill-card">
-    <div class="skill-icon">📊</div>
-    <div class="skill-info">
-      <div class="sk-title">Data Science & BI</div>
-      <div class="sk-desc">EDA, Power BI dashboards, DAX measures, business intelligence</div>
-    </div>
-  </div>
-  <div class="skill-card">
-    <div class="skill-icon">✈️</div>
-    <div class="skill-info">
-      <div class="sk-title">AI Agent Development</div>
-      <div class="sk-desc">Autonomous travel agents, LLM orchestration, tool-use pipelines</div>
-    </div>
-  </div>
-  <div class="skill-card">
-    <div class="skill-icon">🌐</div>
-    <div class="skill-info">
-      <div class="sk-title">Full Stack</div>
-      <div class="sk-desc">Next.js · Node.js · Docker · microservices architecture</div>
-    </div>
-  </div>
-</div>
-
-<!-- 02 PROJECTS -->
-<hr class="divider"/>
-<div class="section-label">02 — Projects</div>
-<div class="projects">
-
-  <!-- Featured -->
-  <div class="project-card featured">
-    <div class="featured-badge">FEATURED</div>
-    <div class="proj-icon">🚀</div>
-    <div class="proj-title">AI Mock Interview Trainer — Placement Assistant</div>
-    <p class="proj-desc">
-      Production-grade AI-native platform that simulates real technical interviews with voice interaction, dynamic DSA
-      challenges, and ATS resume intelligence. Microservices architecture with Kong API Gateway — 5 specialised
-      services (Auth, Resume, Interview, DSA, AI Engine) backed by PostgreSQL, Redis, and MongoDB. RAG-powered
-      semantic retrieval for personalised, grounded feedback.
-    </p>
-    <div class="chips">
-      <span class="chip">LLM + RAG</span>
-      <span class="chip">Vector Store</span>
-      <span class="chip">Microservices</span>
-      <span class="chip">Kong Gateway</span>
-      <span class="chip">Next.js</span>
-      <span class="chip">Docker / K8s</span>
-      <span class="chip">PostgreSQL · Redis · MongoDB</span>
-      <span class="chip">Python · FastAPI</span>
-    </div>
-  </div>
-
-  <!-- AI Travel Agent -->
-  <div class="project-card">
-    <div class="proj-icon">✈️</div>
-    <div class="proj-title">AI Travel Agent</div>
-    <p class="proj-desc">
-      Autonomous LLM-powered travel planning agent that understands natural language trip requests and orchestrates
-      search, booking, and itinerary generation. Uses tool-calling to fetch live data, reason over options, and produce
-      personalised travel plans end-to-end.
-    </p>
-    <div class="chips">
-      <span class="chip">LLM Agents</span>
-      <span class="chip">Tool Calling</span>
-      <span class="chip">Orchestration</span>
-      <span class="chip">Python</span>
-      <span class="chip">Itinerary Generation</span>
-    </div>
-  </div>
-
-  <!-- Pizza -->
-  <div class="project-card">
-    <div class="proj-icon">🍕</div>
-    <div class="proj-title">Pizza Sales Analytics — Power BI Dashboard</div>
-    <p class="proj-desc">
-      End-to-end business intelligence dashboard analysing pizza sales performance — revenue trends, best-selling
-      categories, order volume by size, and top/bottom performing products. Built with Power BI Desktop using DAX
-      calculated measures, interactive slicers, and clean data modelling from a real-world sales dataset.
-    </p>
-    <div class="chips">
-      <span class="chip">Power BI</span>
-      <span class="chip">DAX</span>
-      <span class="chip">Data Modelling</span>
-      <span class="chip">Business Intelligence</span>
-      <span class="chip">Sales Analytics</span>
-    </div>
-  </div>
+![Visitors](https://komarev.com/ghpvc/?username=yourusername&label=Visitors&color=58a6ff&style=for-the-badge&labelColor=161b22)
 
 </div>
 
-<!-- 03 TECH STACK -->
-<hr class="divider"/>
-<div class="section-label">03 — Tech Stack</div>
-<div class="stack-grid">
+---
 
-  <div class="stack-col">
-    <div class="stack-col-label">AI · ML · LLM</div>
-    <div class="stack-item">PyTorch · HuggingFace</div>
-    <div class="stack-item">LangChain · RAG</div>
-    <div class="stack-item">LLM Fine-tuning</div>
-    <div class="stack-item">Scikit-Learn · OpenCV</div>
-    <div class="stack-item">Pandas · NumPy</div>
-  </div>
+# 👨‍💻 About Me
 
-  <div class="stack-col">
-    <div class="stack-col-label">Backend · DevOps</div>
-    <div class="stack-item">Python · FastAPI</div>
-    <div class="stack-item">Java · Spring Boot</div>
-    <div class="stack-item">Docker · Kubernetes</div>
-    <div class="stack-item">PostgreSQL · Oracle DB</div>
-    <div class="stack-item">Redis · MongoDB</div>
-  </div>
+- 🎓 CS undergraduate passionate about intelligent systems
+- 🤖 Building AI-powered applications, RAG pipelines, and LLM workflows
+- 📊 Interested in Data Science, analytics dashboards, and semantic search
+- 🌐 Full Stack Developer with modern backend + frontend systems
+- 🚀 Learning by building one real-world project at a time
 
-  <div class="stack-col">
-    <div class="stack-col-label">Frontend · Analytics</div>
-    <div class="stack-item">React · Next.js</div>
-    <div class="stack-item">JavaScript · HTML · CSS</div>
-    <div class="stack-item">Power BI · DAX</div>
-    <div class="stack-item">Git · Linux</div>
-    <div class="stack-item">Postman · VS Code</div>
-  </div>
+---
+
+# 🧠 Core Skills
+
+### 🤖 AI / LLM Systems
+- RAG pipelines
+- LLM fine-tuning
+- Multi-agent systems
+- Semantic search
+
+### 📊 Data Science & BI
+- EDA
+- Power BI dashboards
+- DAX measures
+- Business intelligence
+
+### ✈️ AI Agent Development
+- Autonomous agents
+- Tool-calling pipelines
+- LLM orchestration
+- Intelligent workflows
+
+### 🌐 Full Stack
+- Next.js
+- Node.js
+- Docker
+- Microservices architecture
+
+---
+
+# 🚀 Featured Projects
+
+## 🧠 AI Mock Interview Trainer — Placement Assistant
+
+> Production-grade AI-native platform that simulates technical interviews with voice interaction, DSA challenges, ATS resume intelligence, and RAG-powered personalised feedback.
+
+![LLM](https://img.shields.io/badge/LLM-161b22?style=flat-square&logoColor=58a6ff)
+![RAG](https://img.shields.io/badge/RAG-161b22?style=flat-square&logoColor=58a6ff)
+![Next.js](https://img.shields.io/badge/Next.js-161b22?style=flat-square&logo=nextdotjs&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-161b22?style=flat-square&logo=docker&logoColor=2496ED)
+![FastAPI](https://img.shields.io/badge/FastAPI-161b22?style=flat-square&logo=fastapi&logoColor=00C7B7)
+
+---
+
+## ✈️ AI Travel Agent
+
+> Autonomous LLM-powered travel planning assistant using tool-calling and orchestration to generate intelligent trip plans.
+
+![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=58a6ff)
+![Agents](https://img.shields.io/badge/LLM_Agents-161b22?style=flat-square&logoColor=58a6ff)
+![Tool Calling](https://img.shields.io/badge/Tool_Calling-161b22?style=flat-square&logoColor=58a6ff)
+
+---
+
+## 🍕 Pizza Sales Analytics — Power BI Dashboard
+
+> Business intelligence dashboard analysing revenue trends, order sizes, product performance, and sales insights using Power BI and DAX.
+
+![Power BI](https://img.shields.io/badge/Power_BI-161b22?style=flat-square&logo=powerbi&logoColor=F2C811)
+![DAX](https://img.shields.io/badge/DAX-161b22?style=flat-square&logoColor=58a6ff)
+![Analytics](https://img.shields.io/badge/Analytics-161b22?style=flat-square&logoColor=58a6ff)
+
+---
+
+# 🧰 Tech Stack
+
+<div align="center">
+
+### Languages
+
+![Python](https://img.shields.io/badge/Python-161b22?style=for-the-badge&logo=python&logoColor=58a6ff)
+![Java](https://img.shields.io/badge/Java-161b22?style=for-the-badge&logo=openjdk&logoColor=58a6ff)
+![JavaScript](https://img.shields.io/badge/JavaScript-161b22?style=for-the-badge&logo=javascript&logoColor=FFD700)
+![HTML5](https://img.shields.io/badge/HTML5-161b22?style=for-the-badge&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-161b22?style=for-the-badge&logo=css3&logoColor=1572B6)
+
+### AI · ML · Data Science
+
+![PyTorch](https://img.shields.io/badge/PyTorch-161b22?style=for-the-badge&logo=pytorch&logoColor=EE4C2C)
+![LangChain](https://img.shields.io/badge/LangChain-161b22?style=for-the-badge&logoColor=58a6ff)
+![Scikit Learn](https://img.shields.io/badge/Scikit_Learn-161b22?style=for-the-badge&logo=scikitlearn&logoColor=F7931E)
+![OpenCV](https://img.shields.io/badge/OpenCV-161b22?style=for-the-badge&logo=opencv&logoColor=5C3EE8)
+
+### Backend · DevOps
+
+![FastAPI](https://img.shields.io/badge/FastAPI-161b22?style=for-the-badge&logo=fastapi&logoColor=00C7B7)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-161b22?style=for-the-badge&logo=springboot&logoColor=6DB33F)
+![Docker](https://img.shields.io/badge/Docker-161b22?style=for-the-badge&logo=docker&logoColor=2496ED)
+![MongoDB](https://img.shields.io/badge/MongoDB-161b22?style=for-the-badge&logo=mongodb&logoColor=47A248)
 
 </div>
 
-<!-- FOOTER -->
-<div class="footer">
-  <span class="hl">⚡</span>
-  Open to AI/ML · Data Science · Internships · Collaborations
-  <span class="hl">⚡</span>
+---
+
+# 📊 GitHub Stats
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" height="170"/>
+
+<br/><br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=yourusername&theme=tokyonight&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff" width="60%"/>
+
 </div>
 
-</body>
-</html>
+---
+
+# 🔭 Currently Working On
+
+- 🤖 AI agents and orchestration systems
+- 📚 RAG pipelines and vector databases
+- 📊 Data analytics dashboards
+- 🌐 Full stack AI applications
+- 🚀 Open to internships and collaborations
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:21262d,50:161b22,100:0d1117&height=120&section=footer&text=Open%20to%20AI%20%2F%20ML%20Opportunities&fontColor=58a6ff&fontSize=16&animation=fadeIn" width="100%"/>
+
+</div>
