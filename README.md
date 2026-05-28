@@ -20,10 +20,6 @@
   <img src="https://img.shields.io/badge/Gmail-0d1117?style=for-the-badge&logo=gmail&logoColor=EA4335"/>
 </a>
 
-<a href="https://yourportfolio.com">
-  <img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=58a6ff"/>
-</a>
-
 <img src="https://komarev.com/ghpvc/?username=yourusername&label=PROFILE+VIEWS&color=58a6ff&style=for-the-badge"/>
 
 </div>
